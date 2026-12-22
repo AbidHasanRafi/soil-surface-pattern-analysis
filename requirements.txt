@@ -1,0 +1,9 @@
+# CPU-only PyTorch wheels: much smaller than the default CUDA build, so Streamlit Cloud installs fast
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch>=2.4
+torchvision>=0.19
+streamlit>=1.50
+pillow>=10
+numpy
+pandas
+matplotlib

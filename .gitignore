@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+
+# The app needs only model_config.json + the .pth it loads. Training outputs stay local.
+models/*.csv
+models/*.png
+models/test_results.json
+# Only the lightest model is deployed. Remove this line to also deploy EfficientNet-B0 (SOIL_MODELS=all).
+models/efficientnet_b0.pth

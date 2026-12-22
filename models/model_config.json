@@ -1,0 +1,67 @@
+{
+  "classes": [
+    "Gravel",
+    "Sand",
+    "Silt-Clay"
+  ],
+  "cache_short": 448,
+  "img_h": 384,
+  "img_w": 512,
+  "mean": [
+    0.485,
+    0.456,
+    0.406
+  ],
+  "std": [
+    0.229,
+    0.224,
+    0.225
+  ],
+  "models": [
+    {
+      "arch": "mobilenet_v3_small",
+      "weights": "mobilenet_v3_small.pth",
+      "test_accuracy": 1.0,
+      "test_macro_f1": 1.0,
+      "params_millions": 1.52,
+      "weights_mb": 2.99
+    },
+    {
+      "arch": "efficientnet_b0",
+      "weights": "efficientnet_b0.pth",
+      "test_accuracy": 1.0,
+      "test_macro_f1": 1.0,
+      "params_millions": 4.01,
+      "weights_mb": 7.84
+    }
+  ],
+  "torch": "2.11.0+cu130",
+  "torchvision": "0.26.0+cu130",
+  "trained": "2026-12-01 10:58",
+  "train_config": {
+    "archs": [
+      "mobilenet_v3_small",
+      "efficientnet_b0"
+    ],
+    "classes": [
+      "Gravel",
+      "Sand",
+      "Silt-Clay"
+    ],
+    "cache_short": 448,
+    "img_h": 384,
+    "img_w": 512,
+    "crop": 384,
+    "epochs": 12,
+    "patience": 4,
+    "batch_size": 32,
+    "lr": 0.0005,
+    "weight_decay": 0.0001,
+    "warmup_epochs": 1,
+    "label_smoothing": 0.1,
+    "near_dup_bits": 20,
+    "num_workers": 4,
+    "limit_per_class": 0,
+    "seed": 42
+  }
+}
