@@ -1,0 +1,19 @@
+[theme]
+base = "light"
+primaryColor = "#8E5B3B"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F6F3EF"
+textColor = "#2B2622"
+baseFontSize = 14
+headingFontSizes = ["1.3rem", "1.1rem", "1rem"]
+headingFontWeights = [600, 600, 600]
+baseRadius = "0.6rem"
+
+[client]
+toolbarMode = "minimal"
+
+[server]
+maxUploadSize = 50
+
+[browser]
+gatherUsageStats = false
